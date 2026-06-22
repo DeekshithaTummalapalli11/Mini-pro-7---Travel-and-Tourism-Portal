@@ -1,0 +1,63 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<title>Book Package</title>
+<link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+
+<header class="navbar">
+<h2>✈ WanderWorld</h2>
+<nav>
+<a href="index.html">Home</a>
+<a href="destinations.html">Destinations</a>
+<a href="packages.html">Packages</a>
+<a href="services.html">Services</a>
+<a href="reviews.html">Reviews</a>
+<a href="contact.html">Book Now</a>
+</nav>
+</header>
+
+<section class="form-section">
+
+<h2>Book Your Dream Trip</h2>
+
+<form id="bookingForm">
+
+<input type="text" id="name" placeholder="Full Name" required>
+
+<input type="email" id="email" placeholder="Email Address" required>
+
+<input type="tel" id="phone" placeholder="Phone Number" required>
+
+<select id="destination" required>
+<option value="">Select Destination</option>
+<option>Maldives</option>
+<option>Paris</option>
+<option>Switzerland</option>
+<option>Dubai</option>
+</select>
+
+<select id="package" required>
+<option value="">Select Package</option>
+<option>Silver Package</option>
+<option>Gold Package</option>
+<option>Platinum Package</option>
+</select>
+
+<input type="date" id="travelDate" required>
+
+<input type="number" id="travelers" placeholder="Number of Travelers" required>
+
+<button type="submit">
+Book Now
+</button>
+
+</form>
+
+</section>
+
+<script src="../Js/script.js"></script>
+
+</body>
+</html>
